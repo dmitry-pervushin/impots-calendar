@@ -6,11 +6,11 @@
   ],
   "config_flow": true,
   "documentation": "https://github.com/dmitry-pervushin/impots-calendar",
-  "issue_tracker": "https://github.com/dmitry-pervushin/impots-calendar/issues",
   "integration_type": "service",
   "iot_class": "cloud_polling",
+  "issue_tracker": "https://github.com/dmitry-pervushin/impots-calendar/issues",
   "requirements": [
-    "beautifulsoup4==4.14.3"
+    "beautifulsoup4==4.15.0"
   ],
   "version": "0.1.0"
 }
