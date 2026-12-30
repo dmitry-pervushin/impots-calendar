@@ -1,0 +1,35 @@
+{
+  "title": "Impôts Calendar",
+  "config": {
+    "step": {
+      "user": {
+        "title": "Impôts Calendar",
+        "data": {
+          "postal_code": "Почтовый индекс во Франции",
+          "lookahead_months": "Горизонт событий (месяцы)",
+          "update_months": "Обновлять каждые (календарные месяцы)"
+        }
+      }
+    },
+    "error": {
+      "invalid_settings": "Проверьте французский индекс; интервал обновления не должен превышать горизонт."
+    },
+    "abort": {
+      "already_configured": "Already configured"
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "data": {
+          "postal_code": "Почтовый индекс во Франции",
+          "lookahead_months": "Горизонт событий (месяцы)",
+          "update_months": "Обновлять каждые (календарные месяцы)"
+        }
+      }
+    },
+    "error": {
+      "invalid_settings": "Проверьте французский индекс; интервал обновления не должен превышать горизонт."
+    }
+  }
+}

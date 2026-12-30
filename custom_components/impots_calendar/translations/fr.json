@@ -1,0 +1,35 @@
+{
+  "title": "Impôts Calendar",
+  "config": {
+    "step": {
+      "user": {
+        "title": "Impôts Calendar",
+        "data": {
+          "postal_code": "Code postal français",
+          "lookahead_months": "Horizon (mois)",
+          "update_months": "Actualiser tous les (mois calendaires)"
+        }
+      }
+    },
+    "error": {
+      "invalid_settings": "Vérifiez le code postal ; la fréquence ne doit pas dépasser l’horizon."
+    },
+    "abort": {
+      "already_configured": "Already configured"
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "data": {
+          "postal_code": "Code postal français",
+          "lookahead_months": "Horizon (mois)",
+          "update_months": "Actualiser tous les (mois calendaires)"
+        }
+      }
+    },
+    "error": {
+      "invalid_settings": "Vérifiez le code postal ; la fréquence ne doit pas dépasser l’horizon."
+    }
+  }
+}

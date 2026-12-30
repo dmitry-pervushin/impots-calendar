@@ -1,0 +1,35 @@
+{
+  "title": "Imp\u00f4ts Calendar",
+  "config": {
+    "step": {
+      "user": {
+        "title": "Imp\u00f4ts Calendar",
+        "data": {
+          "postal_code": "French postal code",
+          "lookahead_months": "Look ahead (months)",
+          "update_months": "Update every (calendar months)"
+        }
+      }
+    },
+    "error": {
+      "invalid_settings": "Enter a supported French postal code; update interval must not exceed the horizon."
+    },
+    "abort": {
+      "already_configured": "Already configured"
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "data": {
+          "postal_code": "French postal code",
+          "lookahead_months": "Look ahead (months)",
+          "update_months": "Update every (calendar months)"
+        }
+      }
+    },
+    "error": {
+      "invalid_settings": "Enter a supported French postal code; update interval must not exceed the horizon."
+    }
+  }
+}

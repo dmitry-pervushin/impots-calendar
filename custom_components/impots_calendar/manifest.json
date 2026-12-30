@@ -1,0 +1,16 @@
+{
+  "domain": "impots_calendar",
+  "name": "Imp\u00f4ts Calendar",
+  "codeowners": [
+    "@dmitry-pervushin"
+  ],
+  "config_flow": true,
+  "documentation": "https://github.com/dmitry-pervushin/impots-calendar",
+  "issue_tracker": "https://github.com/dmitry-pervushin/impots-calendar/issues",
+  "integration_type": "service",
+  "iot_class": "cloud_polling",
+  "requirements": [
+    "beautifulsoup4==4.14.3"
+  ],
+  "version": "0.1.0"
+}
